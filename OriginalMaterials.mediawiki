@@ -1,0 +1,21 @@
+== Original Source Materials ==
+
+These documents provided the starting point for the work of this JSR. 
+
+
+{|- border="1"
+!Document
+!Description
+|-
+| [ http://jcp.org/en/procedures/jcp2 Process Document ]
+|The current version of the Process Document
+|-
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Original%20Source%20Materials/JCP-2.9-Final-clean.pdf Process Document with line numbers ]
+|The current version of the Process Document with line numbers
+|-
+| [ http://jcp.org/en/procedures/ec_standing_rules EC Standing Rules ]
+|The current version of the EC Standing Rules
+|-
+|  [ https://jcp.org/aboutJava/communityprocess/ec-public/materials/2014-03-11/Individuals-WG-March-2014.pdf JSR proposal summary ]
+|  Individuals Working Group report summarizing proposal for new JSR (March 2014)
+|}
