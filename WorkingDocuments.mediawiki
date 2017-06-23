@@ -1,0 +1,109 @@
+==Working Documents (the output from this JSR)==
+
+{|- border="1"
+!Date
+!Document
+|-
+| February 9 2016
+| [https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP%20Joining%20Process_v11.pdf JCP Joining Process Flowchart v11 (Final) ]
+|-
+| February 9 2016
+| [https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/MembershipClasses_v7.pdf  Membership Classes Chart v7 (Final) ]
+|-
+| February 9 2016
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-final-clean.pdf  Process Document 2.10 (Final) - clean ]
+|-
+| February 9 2016
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-final-linenum.pdf  Process Document 2.10 (Final) - with line numbers ]
+|-
+| February 9 2016
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-final-redline.pdf  Process Document 2.10 (Final) - redline ]
+|-
+| February 4 2016
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/JCP_Associate%20Membership%20Agreement_v120415.pdf  Associate Membership Agreement (Final) ]
+|-
+| February 4 2016
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/JCP_Employer%20Contribution%20_v120415.pdf  Employer Contribution Agreement (Final) ]
+|-
+| February 4 2016
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/JCP_Partner%20Membership_v120415.pdf  Partner Membership Agreement (Final) ]
+|-
+| February 4 2016
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Associate-diff.pdf  Associate Membership Agreement (Final - changes) ]
+|-
+| February 4 2016
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Employer-diff.pdf  Employer Contribution Agreement (Final - changes) ]
+|-
+| February 4 2016
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Partner-diff.pdf  Partner Membership Agreement (Final - changes) ]
+|-
+| July 8 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/ChangeLog-v11.md  Process Document 2.10 version 11 (Final Release Candidate) - changelog ]
+|-
+| July 8 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-v11-clean.pdf Process Document 2.10 version 11 (Final Release Candidate) - clean ]
+|-
+| July 8 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-v10-PFD-linenum.pdf  Process Document 2.10 version 11  (Final Release Candidate) - with line-numbers ]
+|-
+| July 8 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-v10-PFD-redline.pdf  Process Document 2.10 version 11  (Final Release Candidate) - redline ]
+|-
+| May 13 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/ChangeLog-v10-PFD.md  Process Document 2.10 version 10  (Proposed Final Draft) - changelog ]
+|-
+| May 13 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-v10-PFD-clean.pdf Process Document 2.10 version 10 (Proposed Final Draft) - clean ]
+|-
+| May 13 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-v10-PFD-linenum.pdf  Process Document 2.10 version 10  (Proposed Final Draft) - with line-numbers ]
+|-
+| May 13 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-v10-PFD-redline.pdf  Process Document 2.10 version 10  (Proposed Final Draft) - redline ]
+|-
+| May 13 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP%20Joining%20Process_v10.pdf Joining process workflow v10  (Proposed Final Draft candidate) ]
+|-
+| May 6 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/MembershipClasses_v6.pdf  Membership classes v6 (Proposed Final Draft) ]
+|-
+| March 5 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/ChangeLog-v9-PR.md  Process Document 2.10 version 9 (Public Review) - changelog ]
+|-
+| March 5 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-v9-PR-clean.pdf Process Document 2.10 version 9  (Public Review) - clean ]
+|-
+|March 5 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-v9-PR-linenum.pdf  Process Document 2.10 version 9  (Public Review) - with line-numbers ]
+|-
+| March 5 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/JCP-2.10-v9-PR-redline.pdf  Process Document 2.10 version 9 (Public Review) - redline ]
+|-
+| February&nbsp;26&nbsp;2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/AssociateMembershipAgreement-PR.pdf  Associate Membership Agreement (Public Review and Proposed Final Draft) ]
+|-
+| February 26 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/PartnerMembershipAgreement-PR.pdf  Partner Membership Agreement (Public Review and Proposed Final Draft) ]
+|-
+| February 26 2015
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/EmployerContributionAgreement-PR.pdf Employer Contribution Agreement (Public Review and Proposed Final Draft) ]
+|-
+| May 2014
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/MembershipLevels.md Membership Levels ]
+|-
+| April 28 2014
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Working%20Documents/ExhibitB.md Notes on Exhibit B ]
+|-
+| April 28 2014
+| [ https://github.com/jcp-org/jcpnext4/tree/master/files/Original%20Source%20Materials/ProcessDoc-8April14.pdf Marked up Process Document ]
+|-
+| March 2014
+| [ https://github.com/jcp-org/jcpnext4/issues The Issue Tracker ]
+|}
+
+{|- border="1"
+!Older versions of documents
+|-
+| [[ ProcessDocPreEDR |  Process Document (prior to Public Review) ]]
+|}
+
