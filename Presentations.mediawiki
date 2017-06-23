@@ -1,0 +1,13 @@
+== Presentations==
+
+{|- border="1"
+!Presentation
+!Prepared by
+!Date
+
+|- 
+|  [ https://jcp.org/aboutJava/communityprocess/ec-public/materials/2014-03-11/Individuals-WG-March-2014.pdf  Individuals Working Group report summarizing proposal for new JSR ]
+| Patrick Curran
+| March 2014
+
+|}
